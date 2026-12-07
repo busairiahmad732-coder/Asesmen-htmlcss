@@ -1,0 +1,54 @@
+.profil {
+    background-color: darkorchid;
+    height: 100vh;
+}
+
+.posisi-card {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.ukuran-card {
+    background-color: aqua;
+    width: 18rem;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.ukuran-card img {
+    border-radius: 30%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-body h5 {
+    font-weight: bold;
+    max-width: max-content;
+}
+
+.card-body span{
+    color: green;
+    max-width: max-content;
+    border-radius: 10%;
+    padding: 2px;
+    font-size: 12px;
+}
+
+.card-body button {
+    max-width: max-content;
+    background-color: rgb(2, 46, 242);
+    border-radius: 10px;
+    border: 1px solid black;
+
+    font-size: 12px;
+
+    transition: all 0.5s ease;
+}
+.card-body button:hover {
+   transform: translateY(-2px);
+}
