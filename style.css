@@ -1,6 +1,10 @@
 .profil {
-    background-color: darkorchid;
+    background-color: rgb(73, 245, 16);
     height: 100vh;
+}
+.profil h1 {
+    font-weight: bold;
+    text-shadow: 1px 2px 2px black;
 }
 
 .posisi-card {
@@ -10,14 +14,14 @@
 }
 
 .ukuran-card {
-    background-color: aqua;
+    background-color: white;
     width: 18rem;
     border-radius: 10px;
     padding: 30px;
 }
 
 .ukuran-card img {
-    border-radius: 30%;
+    border-radius: 50%;
 }
 
 .card-body {
@@ -29,6 +33,7 @@
 .card-body h5 {
     font-weight: bold;
     max-width: max-content;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .card-body span{
